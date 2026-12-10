@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CookieSmith Privacy Policy</title>
+<style>body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#1c1b1f}h1{font-size:28px}h2{margin-top:28px}code{background:#f3f1f6;padding:1px 5px;border-radius:4px}a{color:#2b4bbd}</style>
+</head>
+<body>
+<h1>CookieSmith Privacy Policy</h1>
+<p><strong>Last updated: December 9, 2026</strong></p>
+<p><strong>Developer:</strong> Bryan Byfield · <strong>Contact:</strong> <a href="mailto:bryanbyfield0@gmail.com">bryanbyfield0@gmail.com</a></p>
+<p>CookieSmith is a Chrome extension that lets you view, edit, export, import and audit the cookies of the website you are on. This policy explains exactly what it stores and what it sends.</p>
+
+<h2>The short version</h2>
+<ul>
+<li>CookieSmith does <strong>not</strong> collect, sell, share or transmit your cookies, saved profiles, browsing history or any other personal data to me or to anyone else.</li>
+<li>All cookie work happens locally, on your computer, inside your browser.</li>
+<li>The extension contains no analytics, advertising, tracking or crash-reporting code.</li>
+<li>The only outside service the extension talks to is ExtensionPay, and only to check or sell the optional Pro upgrade.</li>
+</ul>
+
+<h2>What CookieSmith can access</h2>
+<ul>
+<li><strong>Cookies of the site you allow.</strong> When you open CookieSmith on a website it asks Chrome for permission to that one site. Only after you click "Allow" can it read and change that site's cookies. You can revoke the permission any time in <code>chrome://extensions</code> &gt; CookieSmith &gt; Details &gt; Site access.</li>
+<li><strong>The address of the current tab</strong>, so it can show which site's cookies you are looking at. It reads this only when you click the CookieSmith icon.</li>
+</ul>
+
+<h2>What CookieSmith stores in your browser</h2>
+<p>Everything below stays in your browser's extension storage. I run no servers and receive none of it.</p>
+<p><strong>Local storage (<code>chrome.storage.local</code>)</strong>, used by CookieSmith itself:</p>
+<ul>
+<li><strong>Pinned cookie names</strong> (Pro), grouped by website, so "delete all except pinned" knows what to keep.</li>
+<li><strong>Saved cookie profiles</strong> (Pro) that you choose to save, grouped by website. A profile contains the full cookies of that site, including their values, names, domains, paths, expiry and flags. These can include login tokens, so treat saved profiles like passwords and delete them when you no longer need them.</li>
+<li><strong>Cached Pro status</strong>: a yes/no flag and the time it was checked, so Pro stays unlocked for up to 30 days if ExtensionPay cannot be reached.</li>
+</ul>
+<p><strong>ExtensionPay library storage.</strong> The bundled ExtensionPay library keeps its own records for the Pro purchase. It uses <code>chrome.storage.sync</code> when available (which Chrome may sync to your other Chrome browsers if you are signed in and have extension sync turned on) and falls back to local storage otherwise:</p>
+<ul>
+<li>a random installation key issued by ExtensionPay for this install,</li>
+<li>the install time,</li>
+<li>the last Pro/purchase status ExtensionPay returned.</li>
+</ul>
+<p>None of these contain cookie data.</p>
+
+<h2>What leaves your device</h2>
+<p>Nothing about your cookies, saved profiles, pins, tabs or browsing is sent anywhere by CookieSmith.</p>
+<p>The only network connection the extension makes is to <strong>ExtensionPay (extensionpay.com)</strong>, solely for the optional one-time "Pro" purchase:</p>
+<ul>
+<li>To check whether your install has been upgraded to Pro, the extension contacts ExtensionPay with the random installation key described above. No cookie, tab or browsing data is included.</li>
+<li>When you click "Go Pro" or "Restore purchase", CookieSmith opens an ExtensionPay page in a new tab. If you buy Pro, you enter your email and card details on the ExtensionPay / Stripe checkout page. Payments are processed by <strong>Stripe</strong>. CookieSmith never sees or stores your email or card details. ExtensionPay stores your email address so you can restore your purchase on another browser. ExtensionPay and Stripe handle that data under their own policies (Stripe: <a href="https://stripe.com/privacy">https://stripe.com/privacy</a>).</li>
+<li>A small part of the ExtensionPay library runs on extensionpay.com pages only, so it can tell the extension when a purchase or login is complete.</li>
+</ul>
+
+<h2>Cookie reports and exports</h2>
+<p>When you export cookies (JSON, cookies.txt, Cookie header) or an audit report, the file is created on your device and goes where you put it. Audit reports do not contain cookie values. Cookie exports do contain cookie values, which can include login tokens. Do not share them.</p>
+
+<h2>Deleting your data</h2>
+<p>You can delete saved profiles and pins from the Tools tab. Uninstalling CookieSmith removes everything it stored on your device. For purchase records held by ExtensionPay or Stripe, contact them directly, or email me and I will help.</p>
+
+<h2>Children</h2>
+<p>CookieSmith is a developer tool and is not directed at children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted at this address with a new date. Changes to data handling will also be disclosed in the Chrome Web Store listing.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: <a href="mailto:bryanbyfield0@gmail.com">bryanbyfield0@gmail.com</a></p>
+</body>
+</html>
